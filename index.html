@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover the real Kerala with Kerala Unfiltered.">
+
+    <title>Kerala Unfiltered | Experience the Real Kerala</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="navbar container">
+
+            <a class="brand" href="#top">
+                <span class="brand-mark">KU</span>
+
+                <span>
+                    KERALA <strong>UNFILTERED</strong>
+                    <small>EXPERIENCE THE REAL KERALA</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#experiences">Experiences</a>
+                <a href="#pricing">Packages</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+
+                <span class="cart-pill">
+                    Cart <b id="cartCount">0</b>
+                </span>
+
+                <button class="theme-toggle" id="themeToggle">
+                    ☾
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-shade"></div>
+
+            <div class="hero-content container">
+
+                <p class="eyebrow" id="greeting">
+                    A JOURNEY BEYOND THE ORDINARY
+                </p>
+
+                <p class="hero-kicker">
+                    SLOW DOWN. BREATHE IN. BELONG.
+                </p>
+
+                <h1>
+                    Experience the<br>
+                    <em>Real Kerala.</em>
+                </h1>
+
+                <p class="hero-description">
+                    From mist-covered mountains to quiet
+                    backwaters, discover a Kerala that
+                    stays with you.
+                </p>
+
+                <a class="button button-gold" href="#experiences">
+                    Explore Experiences <span>↗</span>
+                </a>
+
+                <div class="hero-note">
+                    AUTHENTIC PLACES · LOCAL STORIES ·
+                    MEANINGFUL JOURNEYS
+                </div>
+
+            </div>
+
+            <a class="scroll-cue" href="#about">
+                SCROLL TO DISCOVER ↓
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image-wrap">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=80"
+                        alt="Kerala backwaters and houseboat">
+
+                    <div class="image-caption">
+                        <strong>God's Own Country</strong>
+                        <span>Seen through local eyes.</span>
+                    </div>
+
+                </div>
+
+
+                <div class="about-copy">
+
+                    <p class="eyebrow">A LITTLE ABOUT US</p>
+
+                    <h2>
+                        Not just a destination.<br>
+                        <em>A feeling.</em>
+                    </h2>
+
+                    <p>
+                        Kerala Unfiltered is a travel experience
+                        brand created for curious travellers
+                        who want to explore beyond the usual
+                        tourist stops. We bring you closer to
+                        the landscapes, flavours, traditions
+                        and people that make Kerala unforgettable.
+                    </p>
+
+
+                    <h3>Why travel with us?</h3>
+
+                    <ul class="check-list">
+                        <li>Experiences guided by local knowledge</li>
+                        <li>Small-group and personalised journeys</li>
+                        <li>Thoughtfully selected stays and routes</li>
+                        <li>Culture, nature and food in one journey</li>
+                    </ul>
+
+
+                    <h3>Your journey in three steps</h3>
+
+                    <ol class="steps-list">
+                        <li>
+                            <b>01</b>
+                            Choose an experience
+                        </li>
+
+                        <li>
+                            <b>02</b>
+                            Send us your enquiry
+                        </li>
+
+                        <li>
+                            <b>03</b>
+                            Get ready to explore Kerala
+                        </li>
+                    </ol>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCES SECTION -->
+        <section class="section experiences-section"
+                 id="experiences">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">
+                            FIND YOUR KIND OF KERALA
+                        </p>
+
+                        <h2>
+                            Journeys worth
+                            <em>remembering.</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Every path has a story.
+                        Choose the one you want to experience.
+                    </p>
+
+                </div>
+
+
+                <!-- JavaScript generates the cards here -->
+                <div class="experience-grid"
+                     id="experienceGrid">
+                </div>
+
+
+                <p class="cart-message"
+                   id="cartMessage"
+                   role="status">
+
+                    Choose an experience to add it to your trip list.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRICING SECTION -->
+        <section class="section pricing-section" id="pricing">
+
+            <div class="container pricing-grid">
+
+                <div>
+
+                    <p class="eyebrow">
+                        SIMPLE, CLEAR PRICING
+                    </p>
+
+                    <h2>
+                        Choose your <em>escape.</em>
+                    </h2>
+
+                    <p class="section-intro">
+                        A quick look at our sample starting
+                        packages. Final prices may vary by
+                        date, group size and availability.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Plan a custom journey ↗
+                    </a>
+
+                </div>
+
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <caption>
+                            Sample Kerala experience packages
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th>Experience</th>
+                                <th>Duration</th>
+                                <th>Starting price</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Village Day</td>
+                                <td>1 day</td>
+                                <td>₹999</td>
+                            </tr>
+
+                            <tr>
+                                <td>Hill &amp; Tea Escape</td>
+                                <td>2 days</td>
+                                <td>₹2,499</td>
+                            </tr>
+
+                            <tr>
+                                <td>Backwater Retreat</td>
+                                <td>2 days</td>
+                                <td>₹3,499</td>
+                            </tr>
+
+                            <tr>
+                                <td>Kerala Explorer</td>
+                                <td>4 days</td>
+                                <td>₹6,999</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                    <p class="table-note">
+                        *Illustrative academic project prices.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAP SECTION -->
+        <section class="section map-section" id="find-us">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <div>
+                        <p class="eyebrow">
+                            THE JOURNEY STARTS HERE
+                        </p>
+
+                        <h2>
+                            Find your way to <em>Kerala.</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Explore the landscapes that make
+                        every visit special.
+                    </p>
+
+                </div>
+
+
+                <div class="map-frame">
+
+                    <iframe
+                        title="Map showing Kerala, India"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=74.8%2C8.1%2C77.8%2C12.8&amp;layer=mapnik"
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
+
+                <p class="map-link">
+
+                    <a
+                        href="https://www.openstreetmap.org/#map=7/10.5/76.2"
+                        class="external-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Open the map in a new tab ↗
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+
+            <div class="container contact-grid">
+
+                <div class="contact-copy">
+
+                    <p class="eyebrow">
+                        LET'S PLAN SOMETHING BEAUTIFUL
+                    </p>
+
+                    <h2>
+                        Your Kerala story<br>
+                        starts <em>with a hello.</em>
+                    </h2>
+
+                    <p>
+                        Tell us what kind of journey you have
+                        in mind. Share your details and we'll
+                        show a sample enquiry confirmation.
+                    </p>
+
+
+                    <div class="contact-detail">
+
+                        <span>EMAIL</span>
+
+                        <a href="mailto:hello@keralaunfiltered.example">
+                            hello@keralaunfiltered.example
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <span>FOLLOW OUR JOURNEY</span>
+
+                        <div class="social-links">
+
+                            <a
+                                class="external-link"
+                                href="https://www.instagram.com/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Instagram ↗
+                            </a>
+
+                            <a
+                                class="external-link"
+                                href="https://www.linkedin.com/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                LinkedIn ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ENQUIRY FORM -->
+                <form class="enquiry-form"
+                      id="enquiryForm"
+                      novalidate>
+
+                    <h3>Send an enquiry</h3>
+
+
+                    <label for="visitorName">
+                        Your name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="visitorName"
+                        name="name"
+                        placeholder="Enter your name">
+
+                    <small class="error" id="nameError"></small>
+
+
+                    <label for="visitorEmail">
+                        Email address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="visitorEmail"
+                        name="email"
+                        placeholder="you@example.com">
+
+                    <small class="error" id="emailError"></small>
+
+
+                    <label for="visitorMessage">
+                        What would you love to explore?
+                    </label>
+
+                    <textarea
+                        id="visitorMessage"
+                        name="message"
+                        rows="4"
+                        placeholder="Tell us about your dream Kerala trip...">
+                    </textarea>
+
+                    <small class="error" id="messageError"></small>
+
+
+                    <button class="button button-maroon" type="submit">
+                        Send Enquiry <span>↗</span>
+                    </button>
+
+
+                    <p id="formStatus" class="form-status"
+                       role="status">
+                    </p>
+
+                    <p class="form-note">
+                        Demo form: it validates your details
+                        but does not send data to a server.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <a class="brand footer-brand" href="#top">
+
+                <span class="brand-mark">KU</span>
+
+                <span>
+                    KERALA <strong>UNFILTERED</strong>
+                    <small>EXPERIENCE THE REAL KERALA</small>
+                </span>
+
+            </a>
+
+            <p>
+                Take the slower road. Find the real story.
+            </p>
+
+            <a class="back-top" id="backToTop" href="#top">
+                Back to top ↑
+            </a>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <span>
+                © <span id="currentYear"></span>
+                Kerala Unfiltered. Student project.
+            </span>
+
+            <span>Made with curiosity in India.</span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

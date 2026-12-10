@@ -1,0 +1,1012 @@
+/* =================================
+   1. COLOUR VARIABLES
+================================= */
+
+:root {
+    --primary: #642b3b;
+    --primary-dark: #3d1825;
+    --accent: #c7a36a;
+    --background: #f7f3ec;
+    --surface: #fffdf9;
+    --text: #292321;
+    --muted: #766d68;
+    --line: #e6ddd2;
+    --shadow: 0 18px 45px rgba(49, 29, 29, .10);
+}
+
+
+/* =================================
+   2. DARK THEME VARIABLES
+================================= */
+
+body.dark {
+    --background: #191516;
+    --surface: #241e20;
+    --text: #f3ece5;
+    --muted: #c0b2aa;
+    --line: #413638;
+    --shadow: 0 18px 45px rgba(0, 0, 0, .28);
+}
+
+
+/* =================================
+   3. GENERAL STYLING
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+    transition: background .3s, color .3s;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin-inline: auto;
+}
+
+
+/* =================================
+   4. HEADER AND NAVIGATION
+================================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    font: 700 13px/1.15 Arial, sans-serif;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.brand strong {
+    color: var(--text);
+}
+
+.brand small {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    color: var(--accent);
+    font: 700 12px Arial;
+}
+
+.nav-links,
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font: 12px Arial, sans-serif;
+}
+
+.nav-links a {
+    color: var(--muted);
+    transition: color .2s;
+}
+
+.nav-links a:hover,
+.text-link:hover {
+    color: var(--accent);
+}
+
+.nav-actions {
+    gap: 12px;
+}
+
+.cart-pill {
+    padding: 9px 13px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    color: var(--muted);
+}
+
+.cart-pill b {
+    color: var(--primary);
+}
+
+.theme-toggle,
+.menu-toggle {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* =================================
+   5. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 690px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: #fff;
+
+    background:
+        #332a24
+        url("https://images.unsplash.com/photo-1609766418204-94cafc8a6e8c?auto=format&fit=crop&w=2000&q=85")
+        center 48% / cover no-repeat;
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(31, 18, 20, .82),
+        rgba(31, 18, 20, .48) 48%,
+        rgba(31, 18, 20, .08)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-block: 100px;
+}
+
+.eyebrow,
+.hero-kicker,
+.hero-note,
+.scroll-cue {
+    font: 700 10px Arial, sans-serif;
+    letter-spacing: 2.5px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    margin-bottom: 17px;
+}
+
+.hero-kicker {
+    color: #e7d4b4;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: clamp(54px, 7vw, 92px);
+    line-height: .99;
+    font-weight: 400;
+    letter-spacing: -3px;
+}
+
+h1 em,
+h2 em {
+    color: var(--accent);
+    font-weight: 400;
+}
+
+.hero-description {
+    max-width: 490px;
+    margin: 25px 0 30px;
+    color: #eee6df;
+    font-size: 17px;
+}
+
+
+/* =================================
+   6. BUTTONS
+================================= */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    padding: 14px 22px;
+    border: 0;
+    cursor: pointer;
+
+    font: 700 11px Arial, sans-serif;
+    letter-spacing: 1px;
+
+    transition: transform .25s,
+                background .25s,
+                box-shadow .25s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .18);
+}
+
+.button-gold {
+    background: var(--accent);
+    color: #251b17;
+}
+
+.button-maroon {
+    background: var(--primary);
+    color: white;
+}
+
+.hero-note {
+    margin-top: 70px;
+    color: #e7d9ce;
+    font-size: 8px;
+}
+
+.hero-note span {
+    display: inline-block;
+    width: 25px;
+    height: 1px;
+    margin: 0 10px 3px 0;
+    background: var(--accent);
+}
+
+.scroll-cue {
+    position: absolute;
+    right: 5%;
+    bottom: 30px;
+    color: #fff;
+    font-size: 8px;
+}
+
+
+/* =================================
+   7. GENERAL SECTIONS AND HEADINGS
+================================= */
+
+.section {
+    padding: 105px 0;
+}
+
+h2 {
+    font-size: clamp(36px, 4vw, 54px);
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+}
+
+
+/* =================================
+   8. ABOUT SECTION
+================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.about-image-wrap {
+    position: relative;
+    padding: 0 0 35px 35px;
+}
+
+.about-image-wrap::before {
+    content: "";
+    position: absolute;
+    inset: 35px 35px 0 0;
+    border: 1px solid var(--accent);
+}
+
+.about-image-wrap img {
+    position: relative;
+    height: 510px;
+    object-fit: cover;
+    box-shadow: var(--shadow);
+}
+
+.image-caption {
+    position: absolute;
+    right: -12px;
+    bottom: 0;
+    padding: 18px 24px;
+    background: var(--primary);
+    color: white;
+    display: grid;
+    gap: 3px;
+}
+
+.image-caption strong {
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.image-caption span {
+    color: #eadac4;
+    font: 10px Arial;
+}
+
+.about-copy > p:not(.eyebrow),
+.section-intro {
+    margin: 22px 0;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.about-copy h3 {
+    margin: 24px 0 10px;
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.check-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 15px;
+    color: var(--muted);
+    font: 12px Arial;
+}
+
+.check-list li::before {
+    content: "✓";
+    color: var(--accent);
+    margin-right: 8px;
+}
+
+.steps-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    color: var(--muted);
+    font: 11px Arial;
+}
+
+.steps-list b {
+    display: block;
+    color: var(--accent);
+    font-size: 17px;
+}
+
+
+/* =================================
+   9. EXPERIENCES SECTION
+================================= */
+
+.experiences-section {
+    background: #eee7dc;
+}
+
+body.dark .experiences-section {
+    background: #211b1d;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 42px;
+}
+
+.section-heading > p {
+    max-width: 290px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.experience-card {
+    overflow: hidden;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 22px 45px rgba(49, 29, 29, .16);
+}
+
+.experience-card img {
+    height: 225px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+.card-category {
+    color: var(--accent);
+    font: 700 9px Arial;
+    letter-spacing: 2px;
+}
+
+.card-body h3 {
+    margin: 9px 0;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.card-body p {
+    min-height: 52px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid var(--line);
+}
+
+.card-price {
+    color: var(--primary);
+    font: 700 15px Arial;
+}
+
+.card-bottom button {
+    padding: 9px 12px;
+    border: 1px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    font: 700 9px Arial;
+    letter-spacing: 1px;
+    transition: .2s;
+}
+
+.card-bottom button:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.cart-message {
+    min-height: 24px;
+    margin-top: 20px;
+    color: var(--primary);
+    font: 12px Arial;
+}
+
+
+/* =================================
+   10. PRICING SECTION
+================================= */
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--primary);
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 5px;
+    font: 700 11px Arial;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    font: 13px Arial;
+}
+
+caption {
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    text-align: left;
+    font: 15px Georgia;
+}
+
+th,
+td {
+    padding: 17px 15px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+
+th {
+    color: var(--primary);
+    background: rgba(199, 163, 106, .12);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+td {
+    color: var(--muted);
+}
+
+td:last-child {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.table-note {
+    margin-top: 10px;
+    color: var(--muted);
+    font: 10px Arial;
+}
+
+
+/* =================================
+   11. MAP SECTION
+================================= */
+
+.map-section {
+    background: var(--surface);
+}
+
+.centered {
+    display: block;
+    text-align: center;
+}
+
+.centered > p {
+    margin: 15px auto 0;
+}
+
+.map-frame {
+    height: 360px;
+    overflow: hidden;
+    border: 8px solid var(--background);
+    box-shadow: var(--shadow);
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.map-link {
+    margin-top: 15px;
+    text-align: right;
+    color: var(--primary);
+    font: 11px Arial;
+}
+
+
+/* =================================
+   12. CONTACT SECTION
+================================= */
+
+.contact-section {
+    background: #eee7dc;
+}
+
+body.dark .contact-section {
+    background: #211b1d;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.contact-copy > p:not(.eyebrow) {
+    max-width: 430px;
+    margin: 24px 0;
+    color: var(--muted);
+}
+
+.contact-detail {
+    margin-top: 30px;
+    display: grid;
+    gap: 8px;
+}
+
+.contact-detail > span {
+    color: var(--accent);
+    font: 700 9px Arial;
+    letter-spacing: 2px;
+}
+
+.contact-detail > a,
+.social-links {
+    color: var(--primary);
+    font: 13px Arial;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* =================================
+   13. ENQUIRY FORM
+================================= */
+
+.enquiry-form {
+    padding: 34px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.enquiry-form h3 {
+    margin-bottom: 22px;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.enquiry-form label {
+    display: block;
+    margin: 15px 0 7px;
+    color: var(--muted);
+    font: 11px Arial;
+}
+
+.enquiry-form input,
+.enquiry-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--line);
+    outline: none;
+    background: var(--background);
+    color: var(--text);
+    font: 13px Arial;
+}
+
+.enquiry-form input:focus,
+.enquiry-form textarea:focus {
+    border-color: var(--accent);
+}
+
+.error {
+    display: block;
+    min-height: 15px;
+    color: #b43e46;
+    font: 10px Arial;
+}
+
+.enquiry-form .button {
+    margin-top: 13px;
+}
+
+.form-status {
+    min-height: 20px;
+    margin-top: 13px;
+    color: #31744d;
+    font: 12px Arial;
+}
+
+.form-note {
+    margin-top: 10px;
+    color: var(--muted);
+    font: 10px Arial;
+}
+
+
+/* =================================
+   14. FOOTER
+================================= */
+
+.site-footer {
+    background: var(--primary-dark);
+    color: #f6eee6;
+    padding: 35px 0 20px;
+}
+
+.footer-main,
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-brand {
+    color: #f6eee6;
+}
+
+.footer-brand strong {
+    color: white;
+}
+
+.footer-brand small {
+    color: #d6c0b2;
+}
+
+.footer-main > p {
+    color: #d8c6ba;
+    font-size: 14px;
+}
+
+.back-top {
+    color: var(--accent);
+    font: 11px Arial;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s;
+}
+
+.back-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.footer-bottom {
+    margin-top: 28px;
+    padding-top: 17px;
+    border-top: 1px solid rgba(255, 255, 255, .16);
+    color: #cbb9af;
+    font: 10px Arial;
+}
+
+
+/* =================================
+   15. TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .about-grid,
+    .pricing-grid,
+    .contact-grid {
+        gap: 45px;
+    }
+
+    .about-image-wrap img {
+        height: 440px;
+    }
+
+}
+
+
+/* =================================
+   16. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        min-height: 70px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        order: 4;
+        width: 100%;
+        padding: 10px 0 17px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-actions {
+        gap: 7px;
+    }
+
+    .hero {
+        min-height: 620px;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        padding-block: 80px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-note {
+        max-width: 260px;
+        line-height: 2;
+        margin-top: 50px;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .about-grid,
+    .pricing-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-image-wrap {
+        max-width: 520px;
+    }
+
+    .about-image-wrap img {
+        height: 390px;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading > p {
+        margin-top: 15px;
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .experience-card img {
+        height: 170px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .card-body h3 {
+        font-size: 19px;
+    }
+
+    .card-body p {
+        font-size: 12px;
+    }
+
+    .card-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .map-frame {
+        height: 300px;
+    }
+
+    .contact-grid {
+        gap: 35px;
+    }
+
+}
+
+
+/* =================================
+   17. SMALL MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 480px) {
+
+    .brand {
+        font-size: 11px;
+    }
+
+    .brand-mark {
+        width: 35px;
+        height: 35px;
+    }
+
+    .cart-pill {
+        padding: 8px 9px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 590px;
+    }
+
+    .hero h1 {
+        font-size: 53px;
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card img {
+        height: 220px;
+    }
+
+    .check-list {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-list {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .enquiry-form {
+        padding: 23px;
+    }
+
+    .footer-main,
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
